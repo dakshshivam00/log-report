@@ -6,3 +6,7 @@ __pycache__/
 jobs/
 trials/
 *.egg-info/
+
+evidence/oracle/
+evidence/nop/
+evidence/bugged/
