@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+# Intentional bug for verifier proof: wrong total_requests
+python3 - <<'PY'
+import json
+json.dump(
+    {"total_requests": 5, "unique_ips": 3, "top_path": "/index.html"},
+    open("/app/report.json", "w"),
+)
+print("wrote /app/report.json (BUGGED)")
+PY

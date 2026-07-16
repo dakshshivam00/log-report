@@ -1,0 +1,56 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 4,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784216594.796878,
+            "stop": 1784216594.80817
+        },
+        "tests": [
+            {
+                "name": "evidence/oracle/tests/test_outputs.py::test_report_schema",
+                "status": "passed",
+                "duration": 0.00023987400345504284,
+                "start": 1784216594.807132,
+                "stop": 1784216594.8074691,
+                "retries": 0,
+                "file_path": "evidence/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": "evidence/oracle/tests/test_outputs.py::test_total_requests",
+                "status": "passed",
+                "duration": 0.00013370902161113918,
+                "start": 1784216594.807542,
+                "stop": 1784216594.8077178,
+                "retries": 0,
+                "file_path": "evidence/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": "evidence/oracle/tests/test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00011508396710269153,
+                "start": 1784216594.807769,
+                "stop": 1784216594.8079202,
+                "retries": 0,
+                "file_path": "evidence/oracle/tests/test_outputs.py"
+            },
+            {
+                "name": "evidence/oracle/tests/test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00011204101610928774,
+                "start": 1784216594.807969,
+                "stop": 1784216594.808115,
+                "retries": 0,
+                "file_path": "evidence/oracle/tests/test_outputs.py"
+            }
+        ]
+    }
+}
