@@ -26,3 +26,4 @@ harbor run -p log-report --agent nop
 ## Evidence
 
 See [`evidence/`](evidence/) for local Harbor-contract verifier runs (oracle reward 1, nop reward 0, bugged solution reward 0). Re-run with real `harbor` once Docker is available and paste those trial outputs into the Dynamo form.
+# log-report
